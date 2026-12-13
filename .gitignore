@@ -1,0 +1,7 @@
+.data/
+.DS_Store
+yumio-api/.env
+yumio-api/vendor/
+report/
+docs/
+__pycache__/
